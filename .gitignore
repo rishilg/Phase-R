@@ -1,0 +1,15 @@
+﻿# Node deps
+node_modules/
+**/node_modules/
+
+# Build / output
+dist/
+build/
+
+# Env
+.env
+.env.local
+
+# system files
+.DS_Store
+Thumbs.db

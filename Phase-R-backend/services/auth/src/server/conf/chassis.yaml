@@ -1,0 +1,26 @@
+---
+servicecomb:
+  registry:
+    address: http://0.0.0.0:30100
+  protocols:
+    rest:
+      listenAddress: "0.0.0.0:5055"
+  handler:
+    chain:
+      Provider:
+        rest: Enable-Cors, Authentication_Handler, Paylaod-Validator
+oauth2:
+  google_signup_callback: "http://localhost:5055/api/v1/auth/oAuth/callback"
+  google_signin_callback: "http://localhost:5055/api/v1/auth/oAuth/login/callback"
+  google_credentials_json: '{
+    "web": {
+      "client_id": "1072509420417-jocgdn4djsfs7hq2jqa9dv9j2h67h2h2.apps.googleusercontent.com",
+      "project_id": "phase-r-462908",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_secret": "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",
+      "redirect_uris": ["https://google.com/"],
+      "javascript_origins": ["http://localhost:5055"]
+    }
+  }'

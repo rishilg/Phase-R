@@ -1,0 +1,17 @@
+database:
+  mariadb:
+    host: 127.0.0.1
+    port: 3306
+    user: auth
+    password: auth
+    root_password:
+    dbname: phaser_auth
+    migrate: true
+    migrate_limit:
+    migration_action: status              # Can be: up, down, redo, status
+    connection_pool:
+      max_open_connections: 40       # Max number of open connections
+      max_idle_connections: 10        # Max number of idle connections
+      max_lifetime: 1800              # Max lifetime of a connection in seconds
+      max_idle_time: 60              # Max time a connection can stay idle in seconds
+      connection_timeout: 5s          # Timeout for acquiring a connection

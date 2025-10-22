@@ -1,0 +1,13 @@
+swagger: "2.0"
+info:
+  title: ""
+  version: ""
+basePath: /
+paths:
+  /v1/nutrition/muscle/:
+    post:
+      operationId: GetWorkoutPlanHandler
+      consumes:
+      - '*/*'
+      produces:
+      - '*/*'

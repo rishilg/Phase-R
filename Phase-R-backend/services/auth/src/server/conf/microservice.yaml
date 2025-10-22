@@ -1,0 +1,5 @@
+servicecomb:
+  service:
+    name: auth
+    baseUrl: /api/v1/auth
+    language: en

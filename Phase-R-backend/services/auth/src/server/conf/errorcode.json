@@ -1,0 +1,267 @@
+[
+  {
+    "functionname": "Resource.Signup",
+    "errorcode": "101",
+    "en": "Could not read payload",
+    "status": "500",
+    "errordescription": "Error Could not read payload"
+  },
+  {
+    "functionname": "Service.Signup",
+    "errorcode": "102",
+    "en": "Error 102:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while inserting user to database"
+  },
+  {
+    "functionname": "Service.Signup",
+    "errorcode": "103",
+    "en": "User already with this email !!!",
+    "status": "400",
+    "errordescription": "Email already exists !!!"
+  },
+  {
+    "functionname": "Service.Signup",
+    "errorcode": "104",
+    "en": "user created successfully",
+    "status": "200",
+    "errordescription": "user created successfully"
+  },
+  {
+    "functionname": "Service.ExecInTx",
+    "errorcode": "105",
+    "en": "",
+    "status": "500",
+    "errordescription": "Error while executing in tx"
+  },
+  {
+    "functionname": "Resource.Login",
+    "errorcode": "107",
+    "en": "Could not read payload ",
+    "status": "500",
+    "errordescription": "Error Could not read payload"
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "108",
+    "en": "Please signup before login",
+    "status": "400",
+    "errordescription": "User not Found!! "
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "109",
+    "en": "Incorrect Password ",
+    "status": "400",
+    "errordescription": "Incorrect Password "
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "110",
+    "en": "Error 110:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while converting db model to domain model"
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "111",
+    "en": "Error 111:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while generating token"
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "112",
+    "en": "Loged successfully ",
+    "status": "200",
+    "errordescription": "user Loged successfully "
+  },
+  {
+    "functionname": "Service.RefreshToken",
+    "errorcode": "113",
+    "en": "User not Found!!",
+    "status": "400",
+    "errordescription": "User not Found!! "
+  },
+  {
+    "functionname": "Service.RefreshToken",
+    "errorcode": "114",
+    "en": "Error 114:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while converting db model to domain model"
+  },
+  {
+    "functionname": "Service.RefreshToken",
+    "errorcode": "115",
+    "en": "Error 115:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while generating tokens"
+  },
+  {
+    "functionname": "Service.RefreshToken",
+    "errorcode": "116",
+    "en": "Error 116:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while updating tokens"
+  },
+  {
+    "functionname": "Service.RefreshToken",
+    "errorcode": "117",
+    "en": "Token refreshed successfully",
+    "status": "200",
+    "errordescription": "Token refreshed successfully"
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "118",
+    "en": "Error 118:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while updating DB"
+  },
+  {
+    "functionname": "Service.Logout",
+    "errorcode": "119",
+    "en": "User not Found!!",
+    "status": "404",
+    "errordescription": "User not Found!!"
+  },
+  {
+    "functionname": "Service.Logout",
+    "errorcode": "120",
+    "en": "User not logged in",
+    "status": "400",
+    "errordescription": "User not logged in"
+  },
+  {
+    "functionname": "Service.Logout",
+    "errorcode": "121",
+    "en": "Error 121:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while updating DB"
+  },
+  {
+    "functionname": "Service.IdentitySignUp",
+    "errorcode": "122",
+    "en": "Invalid Social Provider",
+    "status": "400",
+    "errordescription": "Invalid Social Provider"
+  },
+  {
+    "functionname": "Service.IdentitySignUp",
+    "errorcode": "123",
+    "en": "Identity SignUp Redirect Success",
+    "status": "307",
+    "errordescription": "Temp redirection to oAuth2 console"
+  },
+  {
+    "functionname": "Service.IdentitySignUpCallback",
+    "errorcode": "124",
+    "en": "Error 124:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while extracting google profile"
+  },
+  {
+    "functionname": "Service.IdentitySignUpCallback",
+    "errorcode": "125",
+    "en": "Invalid Social Provider",
+    "status": "400",
+    "errordescription": "Invalid Social Provider"
+  },
+  {
+    "functionname": "Service.IdentitySignUpCallback",
+    "errorcode": "126",
+    "en": "user created successfully",
+    "status": "200",
+    "errordescription": "user created successfully"
+  },{
+    "functionname": "Service.IdentitySignUpCallback",
+    "errorcode": "127",
+    "en": "Error 127:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while inserting user to database"
+  },
+  {
+    "functionname": "Service.IdentitySignUpCallback",
+    "errorcode": "128",
+    "en": "User already with this email !!!",
+    "status": "400",
+    "errordescription": "Email already exists !!!"
+  },
+  {
+    "functionname": "Service.IdentitySignUpCallback",
+    "errorcode": "129",
+    "en": "user created successfully",
+    "status": "200",
+    "errordescription": "user created successfully"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "130",
+    "en": "Error 130:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while extracting google profile"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "131",
+    "en": "Please signup before login",
+    "status": "404",
+    "errordescription": "User not Found!!"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "132",
+    "en": "Error 132:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while updating DB"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "133",
+    "en": "Error 133:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while converting db model to domain model"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "134",
+    "en": "Error 134:  Please Contact Help Desk",
+    "status": "500",
+    "errordescription": "Error while generating token"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "135",
+    "en": "Invalid Social Provider",
+    "status": "400",
+    "errordescription": "Invalid Social Provider"
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "136",
+    "en": "Loged successfully ",
+    "status": "200",
+    "errordescription": "user Loged successfully "
+  },
+  {
+    "functionname": "Service.IdentitySignInCallback",
+    "errorcode": "137",
+    "en": "User already logged",
+    "status": "200",
+    "errordescription": "User already logged"
+  },
+  {
+    "functionname": "Service.Login",
+    "errorcode": "138",
+    "en": "User already logged",
+    "status": "200",
+    "errordescription": "User already logged"
+  },
+    {
+        "functionname": "Service.Login",
+        "errorcode": "139",
+        "en": "Found Duplicates",
+        "status": "400",
+        "errordescription": "Error while user login"
+    }
+]

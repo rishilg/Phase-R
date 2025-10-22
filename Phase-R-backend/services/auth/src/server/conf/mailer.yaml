@@ -1,0 +1,6 @@
+mailer:
+  smtpPort: 587
+  retryCount: 3
+  from: noreplynodejs68@gmail.com
+  passwd: wsiofxhvgwkydilz
+  smtpHost: smtp.gmail.com

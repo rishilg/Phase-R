@@ -1,0 +1,11 @@
+---
+logWriters: file,stdout
+# LoggerLevel: |DEBUG|INFO|WARN|ERROR|FATAL
+logLevel: DEBUG
+logFile: log/auth.log
+LogColorMode: always
+logFormatText: false
+logRotateDisable: false
+logRotateAge: 1 # after n days
+logRotateSize: 10 # megabytes
+logBackupCount: 7

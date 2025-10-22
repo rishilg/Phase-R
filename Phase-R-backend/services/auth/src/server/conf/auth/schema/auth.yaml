@@ -1,0 +1,69 @@
+swagger: "2.0"
+info:
+  title: ""
+  version: ""
+basePath: /
+paths:
+  /api/v1/auth/oAuth:
+    get:
+      operationId: OAthu2SignUp
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/oAuth/callback:
+    get:
+      operationId: GoogleSignUpCallBack
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/oAuth/login:
+    get:
+      operationId: OAthu2SignIn
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/oAuth/login/callback:
+    get:
+      operationId: GoogleSignInCallBack
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/user:
+    post:
+      operationId: SignUp
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/user/{uid}/logout:
+    post:
+      operationId: Logout
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/user/{uid}/token-refresh:
+    get:
+      operationId: RefreshToken
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/user/login:
+    post:
+      operationId: Login
+      consumes:
+      - application/json
+      produces:
+      - application/json
+  /api/v1/auth/user/token-auth:
+    get:
+      operationId: TokenAuth
+      consumes:
+      - application/json
+      produces:
+      - application/json

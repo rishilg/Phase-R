@@ -1,0 +1,11 @@
+---
+servicecomb:
+  registry:
+    address: http://0.0.0.0:30101
+  protocols:
+    rest:
+      listenAddress: "127.0.0.1:5056"
+  handler: Enable-Cors
+  openai:
+    api_key: AIzaSyApFwDCT76GVxraGIbU-dvpRDUGcYdO9bw
+    model: gemini-1.5-flash
